@@ -122,6 +122,32 @@ Digite o ID da tarefa para excluir: a1b2c3d4
 - **Identificação**: GUID com exibição truncada (8 caracteres)
 - **Busca**: Por ID parcial usando `StartsWith()`
 
+## Estimativa de Custos
+
+### Execução Local
+- **Custo**: $0.00
+- **Recursos**: CPU e memória local
+- **Armazenamento**: Arquivo JSON local (~1KB por 100 tarefas)
+
+### Cenários de Deploy (Opcional)
+
+#### 1. AWS Lambda + DynamoDB
+- **Lambda**: ~$0.20/mês (1M execuções)
+- **DynamoDB**: ~$1.25/mês (25 RCU/WCU)
+- **Total estimado**: ~$1.45/mês
+
+#### 2. Container (AWS ECS Fargate)
+- **Fargate**: ~$14.40/mês (0.25 vCPU, 0.5GB RAM)
+- **Application Load Balancer**: ~$16.20/mês
+- **Total estimado**: ~$30.60/mês
+
+#### 3. VM Simples (AWS EC2 t3.micro)
+- **EC2**: ~$8.50/mês
+- **EBS**: ~$0.80/mês (8GB)
+- **Total estimado**: ~$9.30/mês
+
+*Valores baseados na região us-east-1. Para estimativas precisas, use a [Calculadora de Preços AWS](https://calculator.aws).*
+
 ## Arquivos de Configuração
 
 - `TaskScheduler.csproj` - Configuração do projeto .NET
