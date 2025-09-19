@@ -1,0 +1,17 @@
+/Workshop/bin/Debug/net8.0/TaskScheduler
+/Workshop/bin/Debug/net8.0/TaskScheduler.deps.json
+/Workshop/bin/Debug/net8.0/TaskScheduler.runtimeconfig.json
+/Workshop/bin/Debug/net8.0/TaskScheduler.dll
+/Workshop/bin/Debug/net8.0/TaskScheduler.pdb
+/Workshop/bin/Debug/net8.0/Newtonsoft.Json.dll
+/Workshop/obj/Debug/net8.0/TaskScheduler.csproj.AssemblyReference.cache
+/Workshop/obj/Debug/net8.0/TaskScheduler.GeneratedMSBuildEditorConfig.editorconfig
+/Workshop/obj/Debug/net8.0/TaskScheduler.AssemblyInfoInputs.cache
+/Workshop/obj/Debug/net8.0/TaskScheduler.AssemblyInfo.cs
+/Workshop/obj/Debug/net8.0/TaskScheduler.csproj.CoreCompileInputs.cache
+/Workshop/obj/Debug/net8.0/TaskScheduler.csproj.CopyComplete
+/Workshop/obj/Debug/net8.0/TaskScheduler.dll
+/Workshop/obj/Debug/net8.0/refint/TaskScheduler.dll
+/Workshop/obj/Debug/net8.0/TaskScheduler.pdb
+/Workshop/obj/Debug/net8.0/TaskScheduler.genruntimeconfig.cache
+/Workshop/obj/Debug/net8.0/ref/TaskScheduler.dll

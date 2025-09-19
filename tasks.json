@@ -1,0 +1,34 @@
+[
+  {
+    "Id": "90d3c4e8-632a-4050-bc49-5e5be566b193",
+    "Name": "TDC 2025",
+    "Description": "Melhor evento do Brasil",
+    "ScheduledTime": "2025-09-19T13:42:00",
+    "IsCompleted": false,
+    "Priority": 1
+  },
+  {
+    "Id": "c5347d35-8a7d-4e0c-bbc1-12cdd099bcec",
+    "Name": "",
+    "Description": "quit",
+    "ScheduledTime": "2025-09-20T15:00:00",
+    "IsCompleted": false,
+    "Priority": 1
+  },
+  {
+    "Id": "fcdba8c5-9520-4135-a7b9-e0f42d8e7801",
+    "Name": "Dan\u00E7ar Michael Jackson",
+    "Description": "moonwalk",
+    "ScheduledTime": "2025-09-19T13:00:00",
+    "IsCompleted": false,
+    "Priority": 2
+  },
+  {
+    "Id": "7d966700-0cc1-4201-b30d-f6272733b509",
+    "Name": "Teste para o Diego",
+    "Description": "Testando o agendador",
+    "ScheduledTime": "2025-09-19T13:13:00",
+    "IsCompleted": false,
+    "Priority": 0
+  }
+]
